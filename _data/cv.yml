@@ -1,0 +1,91 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Parnian Shabani Kamran
+    - name: Email
+      value: pkamran@ucdavis.edu
+    - name: Research Interests
+      value: AI4SE, Trustworthy LLMs, Security
+
+- title: Education
+  type: time_table
+  contents:
+    - title: PhD in Electrical and Computer Engineering
+      institution: University of California, Davis, CA, USA
+      year: 2022 - Present
+
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: R&D Intern
+      institution: Endor Labs, Palo Alto, California
+      year: Jun 2025 - Sep 2025
+      description:
+        - Engineering Team
+    - title: Software Engineer
+      institution: Snapptrip
+      year: Nov 2017 - Dec 2020
+      description:
+        - Fulfillment team
+    - title: Engineer
+      institution: Huawei
+      year: Aug 2016 - Oct 2017
+      description:
+        - LTE network optimization team
+
+- title: Teaching Experience
+  type: time_table
+  contents:
+    - title: Teaching Assistant — MAT 21B Calculus
+      institution: University of California, Davis
+      year: Fall 2025
+      description:
+        - Led weekly discussions and individually designed presentations
+        - Graded exams and assignments
+    - title: Teaching Assistant — ECS 189C Software Correctness
+      institution: University of California, Davis
+      year: Spring 2024
+      description:
+        - Course covering Dafny, Z3, Hypothesis, and Rust
+        - Coordinated with the professor to structure a course for 60+ students
+        - Individually organized weekly office hours
+    - title: Teaching Assistant — EEC 180 Digital Systems II
+      institution: University of California, Davis
+      year: Winter 2023
+      description:
+        - Sophomore-level course in Verilog
+        - Individually organized weekly lab sessions for 20+ students
+    - title: Teaching Assistant — EEC 193A Senior Design Project
+      institution: University of California, Davis
+      year: Fall 2022
+      description:
+        - Sophomore-level course in Internet of Things
+        - Coordinated with the professor to structure a course for 19 students
+        - Individually organized weekly lab sessions and designed 2 lab assignments
+    - title: Teaching Assistant — Computer Architecture
+      institution: ""
+      year: Fall 2016
+      description:
+        - Sophomore-level course in VHDL
+        - Individually organized weekly 4-hour lab sessions for 20+ students
+    - title: Teaching Assistant — Digital System Design II
+      institution: ""
+      year: Spring 2013
+      description:
+        - Sophomore-level course in Verilog
+    - title: Teaching Assistant — Digital System Design
+      institution: ""
+      year: Fall 2011
+      description:
+        - Sophomore-level course in Verilog
+
+- title: Academic Services
+  type: list
+  contents:
+    - Session chair of release engineering and fuzzing 1 at <a href="https://conf.researchr.org/profile/parniankamran">ASE 2024</a>
+
+- title: Volunteer Experience
+  type: list
+  contents:
+    - Student volunteer at <a href="https://conf.researchr.org/home/ase-2024">ASE 2024</a>

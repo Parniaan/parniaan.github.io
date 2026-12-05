@@ -1,0 +1,15 @@
+# this file contains the social media links and usernames of the author
+# the socials will be displayed in the order they are defined here
+
+email: pkamran@ucdavis.edu # your email address
+github_username: parniaan # your GitHub user name
+linkedin_username: parnian-kamran # your LinkedIn user name
+# x_username: parnian_kamran # your X handle
+scholar_userid: Zmdu8N0AAAAJ # your Google Scholar ID
+# orcid_id: # your ORCID ID
+# rss_icon: true
+
+# custom_social: # can be any name here other than the ones already defined above
+#   logo: https://www.alberteinstein.com/wp-content/uploads/2024/03/cropped-favicon-192x192.png # can be png, svg, jpg
+#   title: Custom Social
+#   url: https://www.alberteinstein.com/
