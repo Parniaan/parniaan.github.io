@@ -9,11 +9,11 @@ last_name: Shabani Kamran
 contact_note: >
   Feel free to reach out via email — I'd love to connect!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  PhD student in ECE at UC Davis. Interested in reliable and verifiable systems, code language models, and formal methods.
+  PhD student in ECE at UC Davis. Interested in AI for software engineering (AI4SE), trustworthy LLMs, and security.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: machine-learning, programming-languages, formal-methods, LLMs, software-analysis, academic-website
+keywords: AI4SE, trustworthy-LLMs, security, LLMs, academic-website
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🎓 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
