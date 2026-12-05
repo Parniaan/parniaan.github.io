@@ -105,14 +105,7 @@
       "name": "Research",
       "level": "",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Machine Learning",
-        "Programming Languages",
-        "Formal Methods",
-        "LLMs",
-        "Static Analysis",
-        "Dynamic Analysis"
-      ]
+      "keywords": ["Machine Learning", "Programming Languages", "Formal Methods", "LLMs", "Static Analysis", "Dynamic Analysis"]
     }
   ],
   "languages": [
@@ -126,11 +119,7 @@
     {
       "name": "Computer Science",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "AI4SE",
-        "Trustworthy LLMs",
-        "Security"
-      ]
+      "keywords": ["AI4SE", "Trustworthy LLMs", "Security"]
     }
   ],
   "projects": [
