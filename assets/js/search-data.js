@@ -369,17 +369,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-paper-on-malware-detection-classifiers-using-hardware-performance-counters-published-at-smartnets-2024",
-          title: 'Paper on malware detection classifiers using hardware performance counters published at SmartNets 2024....',
-          description: "",
-          section: "News",},{id: "news-presented-vision-paper-proof-carrying-code-completions-at-the-asyde-workshop-co-located-with-ase-2024",
-          title: 'Presented “Vision Paper: Proof-Carrying Code Completions” at the ASYDE workshop co-located with ASE...',
-          description: "",
-          section: "News",},{id: "news-served-as-session-chair-of-the-release-engineering-and-fuzzing-1-sessions-research-papers-track-at-ase-2024",
+            },},{id: "news-served-as-session-chair-of-the-release-engineering-and-fuzzing-1-sessions-research-papers-track-at-ase-2024",
           title: 'Served as Session Chair of the “Release engineering” and “Fuzzing 1” sessions (Research...',
-          description: "",
-          section: "News",},{id: "news-started-r-amp-amp-d-internship-at-endor-labs-in-palo-alto-california",
-          title: 'Started R&amp;amp;amp;D internship at Endor Labs in Palo Alto, California.',
           description: "",
           section: "News",},{id: "news-committee-member-in-program-committee-within-the-artifact-evaluation-track-icse-2027",
           title: 'Committee Member in Program Committee within the Artifact Evaluation-track, ICSE 2027.',
