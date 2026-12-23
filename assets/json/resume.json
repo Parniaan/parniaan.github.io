@@ -58,6 +58,22 @@
   ],
   "volunteer": [
     {
+      "organization": "ICSE 2027",
+      "position": "Program Committee Member, Artifact Evaluation Track",
+      "url": "https://conf.researchr.org/profile/icse-2027/parniankamran",
+      "startDate": "2026-12-22",
+      "endDate": "",
+      "summary": "Committee Member in Program Committee within the Artifact Evaluation-track"
+    },
+    {
+      "organization": "ASE 2024",
+      "position": "Session Chair",
+      "url": "https://conf.researchr.org/profile/parniankamran",
+      "startDate": "2024-10-30",
+      "endDate": "2024-10-30",
+      "summary": "Chaired the Release engineering and Fuzzing 1 sessions (Research Papers track)"
+    },
+    {
       "organization": "ASE 2024",
       "position": "Student Volunteer",
       "url": "https://conf.researchr.org/home/ase-2024",
